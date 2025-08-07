@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+
+  display: grid;
+  place-items: center;
+
+  padding: 0;
+  margin: 0;
+}
+
+.container {
+  background-color: #000;
+
+  border: 3px solid #ccc;
+  border-radius: 5px;
+
+  padding: 10px;
+}
+
+.container h3 {
+  color: #dd0c29;
+  font-size: 25px;
+
+  border-bottom: 1px dashed #e6e6e6;
+  line-height: 70px;
+
+  padding: 0;
+  margin: 0;
+
+  opacity: 0.8;
+}
+
+.container h3 i {
+  font-size: 20px;
+  padding-right: 5px;
+}
+
+p {
+  color: #dd0c29;
+  text-align: center;
+  display: block;
+  margin-top: 20px;
+}
+
+#form {
+  width: 400px;
+  margin-top: 20px;
+}
+
+.form-control {
+  width: 100%;
+  font-size: 15px;
+  background-color: #fff;
+  border: 0;
+  border-bottom: 3px solid #dd0c29;
+  border-radius: 10px;
+
+  padding: 10px;
+  margin-bottom: 3px;
+
+  transition: all 0.8s;
+}
+
+.form-control:focus {
+  outline: none;
+  border-bottom: 3px solid #50C878;
+}
+
+.form-control::placeholder {
+  color: #dd0c29;
+  opacity: 0.6;
+}
+
+.list-group {
+  height: 300px;
+  list-style-type: none;
+
+  padding: 0;
+  margin: 0;
+
+  overflow-y: scroll;
+}
+
+.list-group li {
+  background-color: #fff;
+  font-size: 15px;
+  border: 1px solid #e6e6e6;
+  border-radius: 5px;
+
+  padding: 10px;
+  margin-top: -1px;
+
+  cursor: pointer;
+}
+
+.list-group li:hover {
+  background-color: #f1f1f1;
+}
+
+.list-group li.completed {
+  color: #dd0c29;
+  font-style: italic;
+  text-decoration: line-through;
+}
+
+.list-group li.completed::after {
+  content: "done";
+  float: right;
+}
+
+.list-group::-webkit-scrollbar {
+  width: 8px;
+}
+
+.list-group::-webkit-scrollbar-thumb {
+  background-color: #dd0c29;
+  border-radius: 10px;
+  border: 1px solid #f5f5f5;
+}
+
+.list-group::-webkit-scrollbar-track {
+  background-color: #fff;
+  border-radius: 10px;
+}
